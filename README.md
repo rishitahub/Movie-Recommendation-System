@@ -216,9 +216,7 @@ Through this project, I am gaining practical experience in:
 ## 👨‍💻 Author
 **Rishita Gupta**
 
-GitHub: [My GitHub Profile](https://github.com/rishitahub)
-LinkedIn: [Connect with me](https://www.linkedin.com/in/rishita-gupta-2bb16633b/)
-Email: rishitagupta.work@gmail.com 
+[GitHub](https://github.com/rishitahub) · [LinkedIn](https://www.linkedin.com/in/rishita-gupta-2bb16633b/) · [Email](mailto:rishitagupta.work@gmail.com)
 
 ---
 
